@@ -26,17 +26,13 @@ GoGlobe is a modern **travel tracking application** built with **React**, **Reac
 
 ## Installation & Setup
 
-1. **Clone the repository**
-
 ```bash
 git clone https://github.com/your-username/goglobe.git
 cd goglobe
-
-
-```
-
 npm install
 npm run dev
+
+```
 
 Future Plans
 
