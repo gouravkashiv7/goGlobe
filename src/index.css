@@ -31,30 +31,78 @@ body {
   color: var(--color-light--2);
   font-weight: 400;
   line-height: 1.6;
+  /* Prevent horizontal scroll on mobile */
+  overflow-x: hidden;
+  /* Better touch handling */
+  -webkit-tap-highlight-color: transparent;
 }
 
+/* Mobile-first responsive base font size */
+@media (max-width: 768px) {
+  html {
+    font-size: 56.25%; /* 9px - better for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 50%; /* 8px - for very small screens */
+  }
+}
+
+/* Labels with mobile responsiveness */
 label {
   font-size: 1.6rem;
   font-weight: 600;
 }
 
+@media (max-width: 768px) {
+  label {
+    font-size: 1.4rem;
+  }
+}
+
+/* Inputs and textareas optimized for mobile */
 input,
 textarea {
   width: 100%;
-  padding: 0.8rem 1.2rem;
+  padding: 1rem 1.2rem; /* Increased padding for better touch */
   font-family: inherit;
   font-size: 1.6rem;
   border: none;
-  border-radius: 5px;
+  border-radius: 8px; /* Slightly larger radius for mobile */
   background-color: var(--color-light--3);
   transition: all 0.2s;
+  /* Mobile-specific improvements */
+  -webkit-appearance: none; /* Remove iOS default styling */
+  appearance: none;
+  min-height: 4.4rem; /* Minimum touch target size for mobile */
+}
+
+/* Mobile-specific input styles */
+@media (max-width: 768px) {
+  input,
+  textarea {
+    font-size: 1.6rem; /* Keep 16px to prevent zoom on iOS */
+    padding: 1.2rem 1.4rem;
+    border-radius: 10px;
+  }
+
+  /* Fix for select elements on mobile */
+  select {
+    min-height: 4.4rem;
+    font-size: 1.6rem;
+  }
 }
 
 input:focus {
   outline: none;
   background-color: #fff;
+  /* Better focus for touch devices */
+  box-shadow: 0 0 0 3px rgba(0, 196, 106, 0.1);
 }
 
+/* CTA buttons optimized for mobile */
 .cta:link,
 .cta:visited {
   display: inline-block;
@@ -64,10 +112,133 @@ input:focus {
   text-decoration: none;
   font-size: 1.6rem;
   font-weight: 600;
-  padding: 1rem 3rem;
-  border-radius: 5px;
+  padding: 1.2rem 2.4rem; /* Adjusted padding for mobile */
+  border-radius: 8px;
+  /* Mobile optimizations */
+  min-height: 4.4rem; /* Minimum touch target size */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
 }
 
-/*
+/* Mobile CTA adjustments */
+@media (max-width: 768px) {
+  .cta:link,
+  .cta:visited {
+    font-size: 1.4rem;
+    padding: 1.4rem 2rem;
+    width: 100%; /* Full width on mobile */
+    max-width: 300px; /* But not too wide */
+    margin: 0 auto; /* Center on mobile */
+    display: flex; /* Ensure proper button behavior */
+  }
+}
 
-*/
+/* Hover states with touch-friendly alternatives */
+@media (hover: hover) {
+  .cta:hover {
+    background-color: #00b359;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 196, 106, 0.3);
+  }
+}
+
+/* Active state for touch devices */
+.cta:active {
+  transform: translateY(0);
+  background-color: #00a352;
+}
+
+/* Additional mobile utilities */
+
+/* Prevent zoom on input focus for iOS */
+@media (max-width: 768px) {
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="number"],
+  input[type="password"],
+  textarea {
+    font-size: 16px !important; /* Prevent zoom on iOS */
+  }
+}
+
+/* Better scrolling on iOS */
+.container {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Safe area insets for notched devices */
+@supports (padding: max(0px)) {
+  body,
+  .header,
+  .footer {
+    padding-left: max(1.2rem, env(safe-area-inset-left));
+    padding-right: max(1.2rem, env(safe-area-inset-right));
+  }
+}
+
+/* Leaflet map mobile optimizations */
+@media (max-width: 768px) {
+  .leaflet-container {
+    /* Ensure map controls are touch-friendly */
+    font-size: 1.4rem;
+  }
+
+  .leaflet-control-zoom a {
+    min-width: 3.5rem;
+    min-height: 3.5rem;
+    line-height: 3.5rem;
+    font-size: 1.8rem;
+  }
+}
+
+/* Utility classes for mobile */
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-only {
+    display: block;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+}
+
+/* Improved focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-brand--2);
+  outline-offset: 2px;
+}
+
+/* Better text selection */
+::selection {
+  background-color: var(--color-brand--2);
+  color: var(--color-dark--1);
+}
+
+/* Loading state improvements for mobile */
+.loading {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Error state styling */
+.error {
+  color: #ff6b6b;
+  font-size: 1.4rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .error {
+    font-size: 1.2rem;
+  }
+}
