@@ -34,7 +34,7 @@
   }
 
   .nav ul {
-    flex-direction: column;
+    flex-direction: row;
     gap: 0.5rem;
     padding: 0.5rem;
   }

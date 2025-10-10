@@ -41,19 +41,20 @@ a.ctaLink:visited {
   }
 
   .nav ul {
-    gap: 2rem;
+    gap: 7rem;
     flex-wrap: wrap;
     justify-content: center;
+    margin: 1rem;
   }
 
   .nav a:link,
   .nav a:visited {
-    font-size: 1.3rem;
+    font-size: 1.5rem;
   }
 
   a.ctaLink:link,
   a.ctaLink:visited {
     padding: 0.8rem 1.5rem;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
   }
 }

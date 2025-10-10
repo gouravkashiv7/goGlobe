@@ -33,6 +33,7 @@
   background-color: var(--color-brand--2);
   color: var(--color-dark--1);
   box-shadow: 0 0.4rem 1.2rem rgba(36, 42, 46, 0.16);
+  white-space: nowrap; /* Prevent text wrapping */
 }
 
 /* Mobile responsiveness */
@@ -50,5 +51,26 @@
     bottom: 2rem;
     font-size: 1.2rem;
     padding: 1rem 1.5rem;
+    /* Mobile-specific positioning improvements */
+    margin-bottom: env(
+      safe-area-inset-bottom,
+      1rem
+    ); /* Account for mobile bottom bars */
+    width: auto;
+    min-width: 200px; /* Ensure minimum width */
+    left: 50%;
+    transform: translateX(-50%);
+    /* Make sure it's above everything */
+    z-index: 10000;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .position {
+    bottom: 1.5rem;
+    font-size: 1.1rem;
+    padding: 0.8rem 1.2rem;
+    min-width: 180px;
   }
 }

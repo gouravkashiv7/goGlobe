@@ -242,3 +242,32 @@ input:focus {
     font-size: 1.2rem;
   }
 }
+
+.cta {
+  display: inline-block;
+  background-color: var(--color-brand--2);
+  color: var(--color-dark--1);
+  text-transform: uppercase;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  transition: all 0.2s;
+}
+
+.cta:hover {
+  background-color: #00b359;
+}
+
+/* Mobile CTA */
+@media (max-width: 768px) {
+  .cta {
+    font-size: 1.4rem;
+    padding: 1.2rem 2rem;
+    min-height: 4.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

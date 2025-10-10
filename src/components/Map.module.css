@@ -4,6 +4,7 @@
   background-color: var(--color-dark--2);
   position: relative;
   min-height: 400px; /* Add minimum height */
+  isolation: isolate;
 }
 
 .map {
@@ -42,9 +43,11 @@
 /* Mobile responsiveness */
 @media (max-width: 768px) {
   .mapContainer {
-    height: 50vh; /* Use viewport height instead of fixed height */
+    height: 65vh;
     min-height: 300px;
-    flex: none; /* Remove flex growth on mobile */
+    flex: none;
+    /* Create safe area for buttons */
+    padding-bottom: env(safe-area-inset-bottom, 0px);
   }
 
   :global(.leaflet-popup .leaflet-popup-content) {
