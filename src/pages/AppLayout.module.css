@@ -11,7 +11,7 @@
   .app {
     padding: 1rem;
     flex-direction: column;
-    height: auto;
+    height: 100vh; /* Keep full viewport height */
     min-height: 100vh;
   }
 }
