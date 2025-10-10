@@ -4,7 +4,6 @@
   background-color: var(--color-dark--2);
   border-radius: 7px;
   overflow: auto;
-
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -44,4 +43,33 @@
 .city a:visited {
   font-size: 1.6rem;
   color: var(--color-brand--1);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .city {
+    padding: 1.5rem 2rem;
+    max-height: 60%;
+    gap: 1.5rem;
+  }
+
+  .city h3 {
+    font-size: 1.6rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .city h3 span {
+    font-size: 2.8rem;
+  }
+
+  .city p {
+    font-size: 1.4rem;
+  }
+
+  .city a:link,
+  .city a:visited {
+    font-size: 1.4rem;
+  }
 }

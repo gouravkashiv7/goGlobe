@@ -6,3 +6,12 @@
   font-size: 1.2rem;
   color: var(--color-light--1);
 }
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .copyright {
+    font-size: 1rem;
+    text-align: center;
+    padding: 0 1rem;
+  }
+}

@@ -13,3 +13,12 @@
 .cityList::-webkit-scrollbar {
   width: 0;
 }
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .cityList {
+    height: 50vh;
+    gap: 1rem;
+    padding: 0.5rem;
+  }
+}

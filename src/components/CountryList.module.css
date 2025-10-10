@@ -4,9 +4,18 @@
   list-style: none;
   overflow-y: auto;
   overflow-x: hidden;
-
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-content: start;
   gap: 1.6rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .countryList {
+    height: 50vh;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0.5rem;
+  }
 }

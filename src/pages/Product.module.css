@@ -32,3 +32,29 @@
 .product section a {
   margin-top: 2rem;
 }
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .product {
+    margin: 1rem;
+    padding: 1.5rem 2rem;
+    min-height: calc(100vh - 2rem);
+  }
+
+  .product section {
+    width: 100%;
+    margin: 3rem auto;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .product h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .product p {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+}
