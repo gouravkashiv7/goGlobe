@@ -1,4 +1,4 @@
-import { useCities } from "../Contexts/CitiesContext";
+import { useCities } from "../contexts/CitiesContext";
 
 import styles from "./CountryList.module.css";
 import Spinner from "./Spinner";

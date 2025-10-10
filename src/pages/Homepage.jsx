@@ -17,7 +17,7 @@ export default function Homepage() {
           forget your journeys, and share your adventures with friends around
           the globe.
         </h2>
-        <Link to="/app" className="cta">
+        <Link to="/login" className="cta">
           Start Exploring Now
         </Link>
       </section>

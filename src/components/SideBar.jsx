@@ -1,6 +1,5 @@
 import { Outlet } from "react-router-dom";
 import AppNav from "./AppNav";
-import CityList from "./CityList";
 import Footer from "./Footer";
 import Logo from "./Logo";
 import styles from "./SideBar.module.css";
