@@ -1,6 +1,5 @@
 .homepage {
-  min-height: 100vh;
-  height: 100vh;
+  height: 96vh;
   margin: 0;
   background-image: linear-gradient(
       rgba(36, 42, 46, 0.8),
@@ -23,7 +22,6 @@
   text-align: center;
   max-width: 800px;
   width: 100%;
-  padding: 2rem;
   flex: 1;
   justify-content: center;
   /* Remove gap and use individual margins for better control */
@@ -85,8 +83,8 @@
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
   .homepage {
-    height: 100vh;
-    min-height: 100vh;
+    height: 98vh;
+    min-height: 95vh;
     min-height: -webkit-fill-available;
     justify-content: center;
   }
@@ -101,13 +99,13 @@
   .homepage h1 {
     font-size: 2.4rem;
     line-height: 1.2;
-    margin-bottom: 123px; /* Reduced space for mobile */
+    margin-bottom: 2rem; /* Reduced space for mobile */
   }
 
   .homepage h2 {
     font-size: 1.4rem;
     line-height: 1.5;
-    margin-bottom: 111px; /* Reduced space for mobile */
+    margin-bottom: 3rem; /* Reduced space for mobile */
     color: var(--color-light--3);
     padding: 0 0.5rem;
   }
@@ -128,8 +126,8 @@
 /* Small Mobile Devices */
 @media (max-width: 480px) {
   .homepage {
-    height: 100vh;
-    min-height: 100vh;
+    height: 98vh;
+    min-height: 90vh;
   }
 
   .homepage section {
@@ -139,13 +137,13 @@
   .homepage h1 {
     font-size: 3rem;
     line-height: 1.8;
-    margin-bottom: 123px;
+    margin-bottom: 18rem;
   }
 
   .homepage h2 {
     font-size: 1.8rem;
     line-height: 1.9;
-    margin-bottom: 111px;
+    margin-bottom: 7rem;
     padding: 0;
   }
 
@@ -167,7 +165,6 @@
     margin-bottom: 3.5rem;
   }
 }
-
 /* Fix for iOS Safari */
 @supports (-webkit-touch-callout: none) {
   .homepage {
@@ -184,28 +181,4 @@
     padding-left: max(0px, env(safe-area-inset-left));
     padding-right: max(0px, env(safe-area-inset-right));
   }
-}
-
-/* PageNav spacing */
-.homepage :global(.nav) {
-  flex-shrink: 0;
-  padding: 2rem 2rem 0 2rem;
-}
-
-@media (max-width: 768px) {
-  .homepage :global(.nav) {
-    padding: 1rem 1.5rem 0 1.5rem;
-  }
-}
-.homepage section {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 1rem; /* Small base gap */
-  max-width: 800px;
-  width: 100%;
-  padding: 2rem;
-  flex: 1;
-  justify-content: center;
 }

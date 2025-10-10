@@ -10,7 +10,9 @@
   align-items: center;
   gap: 4rem;
 }
-
+.nav li {
+  padding: 18px;
+}
 .nav a:link,
 .nav a:visited {
   text-decoration: none;
@@ -41,7 +43,7 @@ a.ctaLink:visited {
   }
 
   .nav ul {
-    gap: 7rem;
+    gap: 1rem;
     flex-wrap: wrap;
     justify-content: center;
     margin: 1rem;

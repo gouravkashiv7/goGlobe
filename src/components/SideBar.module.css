@@ -15,8 +15,7 @@
     flex-basis: auto;
     padding: 1.5rem;
     height: auto;
-    min-height: 30vh; /* Adjust based on content */
-    max-height: 35vh; /* Limit height on mobile */
+    height: 35vh; /* Adjust based on content */
     width: 100%;
     overflow-y: auto; /* Allow scrolling within sidebar */
     align-items: flex-start;

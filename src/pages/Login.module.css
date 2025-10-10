@@ -37,4 +37,8 @@
     padding: 1.5rem 2rem;
     gap: 1.5rem;
   }
+  .btn {
+    margin-top: 15px;
+    margin-bottom: 11px;
+  }
 }

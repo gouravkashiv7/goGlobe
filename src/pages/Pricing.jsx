@@ -7,6 +7,7 @@ export default function Product() {
     <main className={styles.product}>
       <PageNav />
       <section>
+        <img src="img-2.jpg" alt="overview of a large city with skyscrapers" />
         <div>
           <h2>
             Embark on your global journey.
@@ -22,7 +23,6 @@ export default function Product() {
           src="travel-map.jpg"
           alt="Traveler exploring a world map with pins and markers"
         / */}
-        <img src="img-2.jpg" alt="overview of a large city with skyscrapers" />
       </section>
     </main>
   );

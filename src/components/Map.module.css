@@ -43,7 +43,7 @@
 /* Mobile responsiveness */
 @media (max-width: 768px) {
   .mapContainer {
-    height: 65vh;
+    max-height: 65vh;
     min-height: 300px;
     flex: none;
     /* Create safe area for buttons */
